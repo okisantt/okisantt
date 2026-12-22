@@ -1,7 +1,9 @@
+<p>
 <a href="https://www.santt.dev/"><picture>
 <source media="(max-width: 600px)" srcset="assets/capa-celular-en.svg">
 <img src="assets/capa-en.svg" width="100%" alt="Isaac Santt. I turn rules, data and processes into reliable software. Back end, automation and security.">
 </picture></a>
+</p>
 
 <div align="center">
 
@@ -15,29 +17,33 @@ I study Software Engineering and have been coding since 2018. I like taking work
 
 ### Fuligem
 
+<p>
 <a href="https://github.com/okisantt/fuligem-vitrine"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/fuligem-parado.webp">
 <img src="assets/fuligem.webp" width="100%" alt="Fuligem preview: trailer, home screen, NPCs, character sheet and 3D city map">
 </picture></a>
+</p>
 
 **A whole cathedral city for text role-play.** It has 56 NPCs with their own sheets and memory, 37 settings with real-time rooms and a 3D map drawn in the browser. An original project, from the world to the rules and the code. The live site is a showcase; accounts and conversations open later.
 
 <sub>TypeScript, React, Three.js, Hono, Cloudflare Workers, D1 and Durable Objects</sub>
 
-[**Visit the city**](https://fuligem-rpg.pages.dev/) &nbsp;&nbsp; [Screenshots and trailer](https://github.com/okisantt/fuligem-vitrine)
+[**Visit the city**](https://fuligem-rpg.pages.dev/) &nbsp;&nbsp; [Trailer with sound (51 s)](https://cdn.jsdelivr.net/gh/okisantt/fuligem-vitrine@main/midia/trailer.mp4) &nbsp;&nbsp; [Screenshots and how it works](https://github.com/okisantt/fuligem-vitrine)
 
 ### Localizador Brigada
 
+<p>
 <a href="https://github.com/okisantt/localizador-brigada-vitrine"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/localizador-brigada-parado.webp">
 <img src="assets/localizador-brigada.webp" width="100%" alt="Localizador Brigada demo: the incident photo opens Google Maps at the exact spot">
 </picture></a>
+</p>
 
 **From a WhatsApp photo to the scene in a few taps.** An Android app for a civilian fire brigade: it reads the location stored in the photo and opens Google Maps at that spot. It saves emergency points by GPS, works offline and does not even ask for internet permission.
 
 <sub>Kotlin, Jetpack Compose and Material 3</sub>
 
-[**Screenshots, video and how it works**](https://github.com/okisantt/localizador-brigada-vitrine)
+[**Screenshots and how it works**](https://github.com/okisantt/localizador-brigada-vitrine) &nbsp;&nbsp; [Video (19 s)](https://cdn.jsdelivr.net/gh/okisantt/localizador-brigada-vitrine@main/midia/demo.mp4)
 
 <table>
 <tr>

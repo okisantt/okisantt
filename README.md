@@ -1,7 +1,9 @@
+<p>
 <a href="https://www.santt.dev/"><picture>
 <source media="(max-width: 600px)" srcset="assets/capa-celular.svg">
 <img src="assets/capa.svg" width="100%" alt="Isaac Santt. Transformo regras, dados e processos em software confiável. Back-end, automação e segurança.">
 </picture></a>
+</p>
 
 <div align="center">
 
@@ -15,29 +17,33 @@ Estudo Engenharia de Software e programo desde 2018. Gosto de pegar o que vive e
 
 ### Fuligem
 
+<p>
 <a href="https://github.com/okisantt/fuligem-vitrine"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/fuligem-parado.webp">
 <img src="assets/fuligem.webp" width="100%" alt="Prévia do Fuligem: trailer, tela inicial, NPCs, ficha de personagem e mapa 3D da cidade">
 </picture></a>
+</p>
 
 **Uma cidade-catedral inteira para interpretar por texto.** São 56 NPCs com ficha e memória própria, 37 cenários com salas em tempo real e um mapa 3D desenhado no navegador. Projeto autoral, do mundo às regras e ao código. O site no ar é a vitrine; contas e conversas abrem depois.
 
 <sub>TypeScript, React, Three.js, Hono, Cloudflare Workers, D1 e Durable Objects</sub>
 
-[**Visitar a cidade**](https://fuligem-rpg.pages.dev/) &nbsp;&nbsp; [Prints e trailer](https://github.com/okisantt/fuligem-vitrine)
+[**Visitar a cidade**](https://fuligem-rpg.pages.dev/) &nbsp;&nbsp; [Trailer com som (51 s)](https://cdn.jsdelivr.net/gh/okisantt/fuligem-vitrine@main/midia/trailer.mp4) &nbsp;&nbsp; [Prints e como funciona](https://github.com/okisantt/fuligem-vitrine)
 
 ### Localizador Brigada
 
+<p>
 <a href="https://github.com/okisantt/localizador-brigada-vitrine"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/localizador-brigada-parado.webp">
 <img src="assets/localizador-brigada.webp" width="100%" alt="Demonstração do Localizador Brigada: a foto da ocorrência abre o Google Maps no ponto exato">
 </picture></a>
+</p>
 
 **Da foto no WhatsApp ao lugar da ocorrência em poucos toques.** Aplicativo Android para uma brigada de bombeiros civis: lê a localização gravada na foto e abre o Google Maps no ponto. Guarda pontos de urgência com GPS, funciona sem internet e nem pede essa permissão.
 
 <sub>Kotlin, Jetpack Compose e Material 3</sub>
 
-[**Prints, vídeo e como funciona**](https://github.com/okisantt/localizador-brigada-vitrine)
+[**Prints e como funciona**](https://github.com/okisantt/localizador-brigada-vitrine) &nbsp;&nbsp; [Vídeo (19 s)](https://cdn.jsdelivr.net/gh/okisantt/localizador-brigada-vitrine@main/midia/demo.mp4)
 
 <table>
 <tr>
