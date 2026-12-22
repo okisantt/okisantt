@@ -49,6 +49,7 @@ Estudo Engenharia de Software e programo desde 2018. Gosto de pegar o que vive e
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/okisantt/epi-sentinel"><picture>
+<source media="(max-width: 600px)" srcset="assets/epi-sentinel-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/epi-sentinel-parado.webp">
 <img src="assets/epi-sentinel.webp" width="100%" alt="Demonstração do EPI Sentinel: entrega bloqueada por CA vencido e trilha de auditoria conferida">
 </picture></a>
@@ -61,6 +62,7 @@ Controle de equipamentos de proteção: estoque, validade, entregas e uma trilha
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/okisantt/Painel-Hacking"><picture>
+<source media="(max-width: 600px)" srcset="assets/painel-hacking-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/painel-hacking-parado.webp">
 <img src="assets/painel-hacking.webp" width="100%" alt="Demonstração do Painel Hacking: trilha em etapas, busca e progresso">
 </picture></a>
@@ -75,6 +77,7 @@ Mais de 1.300 recursos de cibersegurança em uma trilha com ordem, busca e progr
 <tr>
 <td valign="top">
 <a href="https://github.com/okisantt/bloco_afazeres"><picture>
+<source media="(max-width: 600px)" srcset="assets/bloco-de-afazeres-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/bloco-de-afazeres-parado.webp">
 <img src="assets/bloco-de-afazeres.webp" width="100%" alt="Demonstração do Bloco de Afazeres: tarefas, hábitos, metas e tema escuro">
 </picture></a>
@@ -87,6 +90,7 @@ Tarefas, metas e hábitos no seu computador, sem conta e sem nuvem.
 </td>
 <td valign="top">
 <a href="https://github.com/okisantt/portfolio"><picture>
+<source media="(max-width: 600px)" srcset="assets/portfolio-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-parado.webp">
 <img src="assets/portfolio.webp" width="100%" alt="Passeio pelo portfólio santt.dev">
 </picture></a>
@@ -105,12 +109,18 @@ O site de onde vem este papel rasgado, com um fluxo seguro para pedir o currícu
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://oki-artisti-digital.web.app/"><img src="assets/midnight-canvas.webp" width="100%" alt="Página do livro Midnight Canvas"></a>
+<a href="https://oki-artisti-digital.web.app/"><picture>
+<source media="(max-width: 600px)" srcset="assets/midnight-canvas-celular.webp">
+<img src="assets/midnight-canvas.webp" width="100%" alt="Página do livro Midnight Canvas">
+</picture></a>
 
 **[Midnight Canvas](https://github.com/okisantt/midnight-canvas).** Livro digital de arte em inglês e português, com o site que o vende. HTML, CSS e JavaScript, sem framework.
 </td>
 <td width="50%" valign="top">
-<a href="https://mentesemacao.web.app/"><img src="assets/mentes-em-acao.webp" width="100%" alt="Página do kit educativo Mentes em Ação"></a>
+<a href="https://mentesemacao.web.app/"><picture>
+<source media="(max-width: 600px)" srcset="assets/mentes-em-acao-celular.webp">
+<img src="assets/mentes-em-acao.webp" width="100%" alt="Página do kit educativo Mentes em Ação">
+</picture></a>
 
 **[Mentes em Ação](https://mentesemacao.web.app/).** Kit educativo com 30 atividades para a família, com site próprio e jogo para PC e Android.
 </td>

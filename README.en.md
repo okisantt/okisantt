@@ -49,6 +49,7 @@ I study Software Engineering and have been coding since 2018. I like taking work
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/okisantt/epi-sentinel"><picture>
+<source media="(max-width: 600px)" srcset="assets/epi-sentinel-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/epi-sentinel-parado.webp">
 <img src="assets/epi-sentinel.webp" width="100%" alt="EPI Sentinel demo: a delivery blocked by an expired certificate and a verified audit trail">
 </picture></a>
@@ -61,6 +62,7 @@ Protective equipment control: stock, expiry dates, deliveries and an audit trail
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/okisantt/Painel-Hacking"><picture>
+<source media="(max-width: 600px)" srcset="assets/painel-hacking-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/painel-hacking-parado.webp">
 <img src="assets/painel-hacking.webp" width="100%" alt="Painel Hacking demo: staged path, search and progress">
 </picture></a>
@@ -75,6 +77,7 @@ More than 1,300 cybersecurity resources in a path with order, search and saved p
 <tr>
 <td valign="top">
 <a href="https://github.com/okisantt/bloco_afazeres"><picture>
+<source media="(max-width: 600px)" srcset="assets/bloco-de-afazeres-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/bloco-de-afazeres-parado.webp">
 <img src="assets/bloco-de-afazeres.webp" width="100%" alt="Bloco de Afazeres demo: tasks, habits, goals and dark theme">
 </picture></a>
@@ -87,6 +90,7 @@ Tasks, goals and habits on your own computer, with no account and no cloud.
 </td>
 <td valign="top">
 <a href="https://github.com/okisantt/portfolio"><picture>
+<source media="(max-width: 600px)" srcset="assets/portfolio-celular.webp">
 <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-parado.webp">
 <img src="assets/portfolio.webp" width="100%" alt="A tour of the santt.dev portfolio">
 </picture></a>
@@ -105,12 +109,18 @@ The site this torn paper comes from, with a secure flow to request my résumé. 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://oki-artisti-digital.web.app/"><img src="assets/midnight-canvas.webp" width="100%" alt="Midnight Canvas book page"></a>
+<a href="https://oki-artisti-digital.web.app/"><picture>
+<source media="(max-width: 600px)" srcset="assets/midnight-canvas-celular.webp">
+<img src="assets/midnight-canvas.webp" width="100%" alt="Midnight Canvas book page">
+</picture></a>
 
 **[Midnight Canvas](https://github.com/okisantt/midnight-canvas).** A digital art e-book in English and Portuguese, and the site that sells it. HTML, CSS and JavaScript, no framework.
 </td>
 <td width="50%" valign="top">
-<a href="https://mentesemacao.web.app/"><img src="assets/mentes-em-acao.webp" width="100%" alt="Mentes em Ação learning kit page"></a>
+<a href="https://mentesemacao.web.app/"><picture>
+<source media="(max-width: 600px)" srcset="assets/mentes-em-acao-celular.webp">
+<img src="assets/mentes-em-acao.webp" width="100%" alt="Mentes em Ação learning kit page">
+</picture></a>
 
 **[Mentes em Ação](https://mentesemacao.web.app/).** A learning kit with 30 family activities, its own site and a game for PC and Android.
 </td>
