@@ -154,7 +154,7 @@ Prefiro mostrar no código. Cada item leva ao arquivo.
 <img src="https://raw.githubusercontent.com/okisantt/okisantt/rasgo/rasgo.svg" width="100%" alt="Contribuições do último ano desenhadas como a borda de um papel rasgado">
 </picture>
 
-<sub>Quanto mais contribuições no dia, mais fundo o corte. Os projetos privados não entram na conta. Uma <a href=".github/workflows/rasgo.yml">GitHub Action</a> rasga o papel de novo todo dia, com <a href="scripts/rasgo.mjs">este código</a>.</sub>
+<sub>Quanto mais contribuições no dia, mais fundo o corte. Uma <a href=".github/workflows/rasgo.yml">GitHub Action</a> rasga o papel de novo todo dia, com <a href="scripts/rasgo.mjs">este código</a>.</sub>
 
 ## Contato
 

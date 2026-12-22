@@ -154,7 +154,7 @@ I would rather show it in code. Each item links to the file.
 <img src="https://raw.githubusercontent.com/okisantt/okisantt/rasgo/rasgo-en.svg" width="100%" alt="Contributions in the last year drawn as the edge of torn paper">
 </picture>
 
-<sub>The more contributions in a day, the deeper the tear. Private projects are not counted. A <a href=".github/workflows/rasgo.yml">GitHub Action</a> tears the paper again every day, using <a href="scripts/rasgo.mjs">this code</a>.</sub>
+<sub>The more contributions in a day, the deeper the tear. A <a href=".github/workflows/rasgo.yml">GitHub Action</a> tears the paper again every day, using <a href="scripts/rasgo.mjs">this code</a>.</sub>
 
 ## Contact
 
