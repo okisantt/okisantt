@@ -1,0 +1,40 @@
+# Redesenha o papel rasgado com as contribuições do último ano, uma vez por dia.
+# O resultado vai para o branch "rasgo", sempre com um commit só, para não encher o histórico.
+name: rasgo
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/rasgo.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rasgo
+  cancel-in-progress: true
+
+jobs:
+  desenhar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/rasgo.mjs saida
+      - name: Publicar no branch rasgo
+        working-directory: saida
+        run: |
+          git init -q -b rasgo
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Atualiza o rasgo"
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" rasgo
