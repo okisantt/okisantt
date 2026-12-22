@@ -9,12 +9,12 @@ const [pasta = 'dist', usuario = process.env.GITHUB_REPOSITORY_OWNER ?? 'okisant
 const letras = JSON.parse(readFileSync(new URL('./letras.json', import.meta.url), 'utf8'));
 
 const IDIOMAS = {
-  pt: { sufixo: '', numero: 'pt-BR', total: 'contribuições no último ano', nota: 'Cada fiapo é um dia no GitHub', meses: 'jan fev mar abr mai jun jul ago set out nov dez'.split(' ') },
-  en: { sufixo: '-en', numero: 'en-US', total: 'contributions in the last year', nota: 'Each fibre is a day on GitHub', meses: 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ') },
+  pt: { sufixo: '', numero: 'pt-BR', titulo: 'Um ano, dia por dia', total: 'contribuições no último ano', nota: 'Cada fiapo é um dia no GitHub', meses: 'jan fev mar abr mai jun jul ago set out nov dez'.split(' ') },
+  en: { sufixo: '-en', numero: 'en-US', titulo: 'A year, day by day', total: 'contributions in the last year', nota: 'Each fiber is a day on GitHub', meses: 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ') },
 };
 const FORMATOS = {
-  largo: { sufixo: '', w: 1200, h: 300, base: 128, fundo: 122, margem: 48, numero: [66, 82], total: [17, 110], nota: [15, 110], mes: 15, passo: 1 },
-  celular: { sufixo: '-celular', w: 720, h: 420, base: 178, fundo: 170, margem: 40, numero: [92, 108], total: [27, 150], nota: null, mes: 24, passo: 2 },
+  largo: { sufixo: '', w: 1200, h: 264, base: 112, fundo: 106, margem: 48, titulo: [46, 74], nota: [15, 74], mes: 15, passo: 1 },
+  celular: { sufixo: '-celular', w: 720, h: 370, base: 150, fundo: 150, margem: 40, titulo: [62, 98], nota: null, mes: 24, passo: 2 },
 };
 
 /** Números pseudoaleatórios com semente, para o desenho só mudar quando os dados mudam. */
@@ -91,7 +91,7 @@ function desenha({ total, dias }, idioma, formato) {
     .filter(([x], i) => i % formato.passo === 0 && x > margem && x < w - margem)
     .map(([x, mes]) => escreve(idioma.meses[mes], { x, y: h - 22, tamanho: formato.mes, opacidade: 0.55, ancora: 'meio' })).join('');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="${numero} ${idioma.total}"><style>.f{animation:f 2s cubic-bezier(.2,.75,.15,1) both}.s{animation:f 2.5s cubic-bezier(.2,.75,.15,1) both}@keyframes f{from{transform:translateY(-${h}px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="g" x2=".07" y2="1"><stop stop-color="#b3263c"/><stop offset=".28" stop-color="#7c1527"/><stop offset=".55" stop-color="#a3223a"/><stop offset=".8" stop-color="#5d0e1c"/><stop offset="1" stop-color="#99203a"/></linearGradient><clipPath id="r"><rect width="${w}" height="${h}" rx="${w > 1000 ? 14 : 20}"/></clipPath></defs><g clip-path="url(#r)"><rect width="${w}" height="${h}" fill="#050304"/><path class="s" d="${sombra}" fill="#3a0810"/><g class="f"><path d="${folha}" fill="url(#g)"/>${escreve(numero, { x: margem - 3, y: formato.numero[1], tamanho: formato.numero[0], peso: 200 })}${escreve(idioma.total, { x: margem, y: formato.total[1], tamanho: formato.total[0], opacidade: 0.88 })}${formato.nota ? escreve(idioma.nota, { x: w - margem, y: formato.nota[1], tamanho: formato.nota[0], opacidade: 0.72, ancora: 'fim' }) : ''}</g>${rotulos}</g></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="${numero} ${idioma.total}"><style>.f{animation:f 2s cubic-bezier(.2,.75,.15,1) both}.s{animation:f 2.5s cubic-bezier(.2,.75,.15,1) both}@keyframes f{from{transform:translateY(-${h}px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="g" x2=".07" y2="1"><stop stop-color="#b3263c"/><stop offset=".28" stop-color="#7c1527"/><stop offset=".55" stop-color="#a3223a"/><stop offset=".8" stop-color="#5d0e1c"/><stop offset="1" stop-color="#99203a"/></linearGradient><clipPath id="r"><rect width="${w}" height="${h}" rx="${w > 1000 ? 14 : 20}"/></clipPath></defs><g clip-path="url(#r)"><rect width="${w}" height="${h}" fill="#050304"/><path class="s" d="${sombra}" fill="#3a0810"/><g class="f"><path d="${folha}" fill="url(#g)"/>${escreve(idioma.titulo, { x: margem - 2, y: formato.titulo[1], tamanho: formato.titulo[0], peso: 200 })}${formato.nota ? escreve(idioma.nota, { x: w - margem, y: formato.nota[1], tamanho: formato.nota[0], opacidade: 0.72, ancora: 'fim' }) : ''}</g>${rotulos}</g></svg>`;
 }
 
 const dados = process.env.RASGO_DADOS ? JSON.parse(readFileSync(process.env.RASGO_DADOS, 'utf8')) : await calendario();

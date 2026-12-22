@@ -121,7 +121,7 @@ I would rather show it in code. Each item links to the file.
 - **A login that gives attackers nothing.** scrypt, limits per e-mail and per address, and the same response time for accounts that do not exist. [`epi-sentinel/auth.ts`](https://github.com/okisantt/epi-sentinel/blob/main/src/server/auth.ts)
 - **A document that is never exposed.** The résumé sits in private storage, behind an e-mail code, manual approval and a link that expires in 24 hours. [`portfolio/lib/server`](https://github.com/okisantt/portfolio/tree/main/lib/server)
 - **A local API other sites cannot reach.** It listens on `127.0.0.1` only, sends no CORS headers and checks `Host` against DNS rebinding. [`bloco_afazeres/app.ts`](https://github.com/okisantt/bloco_afazeres/blob/main/backend/src/app.ts)
-- **Spreadsheets with no hidden formulas.** Text that Excel would execute is neutralised in the CSV. [`epi-sentinel/reports.ts`](https://github.com/okisantt/epi-sentinel/blob/main/src/server/reports.ts)
+- **Spreadsheets with no hidden formulas.** Text that Excel would execute is neutralized in the CSV. [`epi-sentinel/reports.ts`](https://github.com/okisantt/epi-sentinel/blob/main/src/server/reports.ts)
 - **Victims' photos that do not leak.** The brigade app has no internet permission and deletes its copy of the photo after reading the location. [How it works](https://github.com/okisantt/localizador-brigada-vitrine#privacidade)
 
 ## Tools
@@ -138,7 +138,7 @@ I would rather show it in code. Each item links to the file.
 <img src="https://raw.githubusercontent.com/okisantt/okisantt/rasgo/rasgo-en.svg" width="100%" alt="Contributions in the last year drawn as the edge of torn paper">
 </picture>
 
-<sub>The more contributions in a day, the deeper the tear. A <a href=".github/workflows/rasgo.yml">GitHub Action</a> tears the paper again every day, using <a href="scripts/rasgo.mjs">this code</a>.</sub>
+<sub>The more contributions in a day, the deeper the tear. Private projects are not counted. A <a href=".github/workflows/rasgo.yml">GitHub Action</a> tears the paper again every day, using <a href="scripts/rasgo.mjs">this code</a>.</sub>
 
 ## Contact
 
